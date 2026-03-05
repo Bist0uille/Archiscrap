@@ -1,0 +1,16 @@
+# Données personnelles — CNIL
+output/
+
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Drivers
+chromedriver_win32/
+.chromedriver/
+
+# Divers
+.gemini-clipboard
+*.ods
